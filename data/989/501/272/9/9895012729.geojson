@@ -9,7 +9,19 @@
     "geom:bbox":"-64.86931,32.29637,-64.86931,32.29637",
     "geom:latitude":32.29637,
     "geom:longitude":-64.86931,
+    "gn:admin1_code":"08",
+    "gn:asciiname":"Sandys Parish",
+    "gn:country_code":"BM",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13353871,
+    "gn:latitude":32.29637,
+    "gn:longitude":-64.86931,
+    "gn:modification_date":"2025-06-02",
+    "gn:name":"Sandys Parish",
     "gn:population":7653,
+    "gn:timezone":"Atlantic/Bermuda",
     "iso:country":"BM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669377 (Sandys), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353871: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353871"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +74,7 @@
         }
     ],
     "wof:id":9895012729,
-    "wof:lastmodified":1795735216,
+    "wof:lastmodified":1795932378,
     "wof:name":"Sandys Parish",
     "wof:parent_id":85669377,
     "wof:placetype":"locality",

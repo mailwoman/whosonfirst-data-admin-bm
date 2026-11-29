@@ -9,7 +9,19 @@
     "geom:bbox":"-64.80922,32.26574,-64.80922,32.26574",
     "geom:latitude":32.26574,
     "geom:longitude":-64.80922,
+    "gn:admin1_code":"11",
+    "gn:asciiname":"Warwick Parish",
+    "gn:country_code":"BM",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13353869,
+    "gn:latitude":32.26574,
+    "gn:longitude":-64.80922,
+    "gn:modification_date":"2025-06-02",
+    "gn:name":"Warwick Parish",
     "gn:population":8615,
+    "gn:timezone":"Atlantic/Bermuda",
     "iso:country":"BM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669391 (Warwick), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353869: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353869"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +74,7 @@
         }
     ],
     "wof:id":9895012727,
-    "wof:lastmodified":1795735216,
+    "wof:lastmodified":1795932378,
     "wof:name":"Warwick Parish",
     "wof:parent_id":85669391,
     "wof:placetype":"locality",

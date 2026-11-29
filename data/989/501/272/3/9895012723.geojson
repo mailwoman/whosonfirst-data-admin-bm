@@ -9,7 +9,19 @@
     "geom:bbox":"-64.73897,32.31389,-64.73897,32.31389",
     "geom:latitude":32.31389,
     "geom:longitude":-64.73897,
+    "gn:admin1_code":"09",
+    "gn:asciiname":"Smith's Parish",
+    "gn:country_code":"BM",
+    "gn:dem":1,
+    "gn:feature_class":"P",
+    "gn:feature_code":"PPLL",
+    "gn:geonameid":13353865,
+    "gn:latitude":32.31389,
+    "gn:longitude":-64.73897,
+    "gn:modification_date":"2025-06-02",
+    "gn:name":"Smith's Parish",
     "gn:population":5406,
+    "gn:timezone":"Atlantic/Bermuda",
     "iso:country":"BM",
     "mailwoman:sources":[
         {
@@ -30,6 +42,11 @@
         {
             "citation":"The hierarchy of WOF region 85669381 (Smith's), whose boundary contains the GeoNames point.",
             "property":"wof:hierarchy"
+        },
+        {
+            "citation":"GeoNames row 13353865: its feature class and code, division codes, elevation, timezone and modification date, as the gn: properties state them.",
+            "property":"gn:geonameid",
+            "url":"https://www.geonames.org/13353865"
         }
     ],
     "mz:is_current":1,
@@ -57,7 +74,7 @@
         }
     ],
     "wof:id":9895012723,
-    "wof:lastmodified":1795735216,
+    "wof:lastmodified":1795932378,
     "wof:name":"Smith's Parish",
     "wof:parent_id":85669381,
     "wof:placetype":"locality",
